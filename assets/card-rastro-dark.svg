@@ -1,11 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="448" height="218" viewBox="0 0 448 218" role="img" aria-label="rastro: complaint-to-root-cause AI agent">
-<g transform="translate(14,14)">
-<rect x=".5" y=".5" width="419" height="189" rx="12" fill="#141416" stroke="#26262a"/>
-<rect x="24" y="24" width="4" height="22" rx="2" fill="#d4885a"/>
-<text x="38" y="41" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="700" fill="#f5f5f4">rastro</text>
-<text x="396" y="41" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" fill="#d4885a">↗</text>
-<text x="24" y="66" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#d4885a">Complaint-to-root-cause AI agent</text>
-<text x="24" y="92" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#a8a29e">LangGraph agent that follows a CRM complaint</text><text x="24" y="111" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#a8a29e">through SAP-format ERP records to the machine,</text><text x="24" y="130" font-family="'Plus Jakarta Sans','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#a8a29e">with cited evidence, human review and evals.</text>
-<rect x="24.0" y="148" width="78" height="22" rx="6" fill="#0a0a0b" stroke="#26262a"/><text x="63" y="163" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a8a29e">LangGraph</text><rect x="110.0" y="148" width="64" height="22" rx="6" fill="#0a0a0b" stroke="#26262a"/><text x="142" y="163" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a8a29e">LiteLLM</text><rect x="182.0" y="148" width="71" height="22" rx="6" fill="#0a0a0b" stroke="#26262a"/><text x="218" y="163" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a8a29e">pgvector</text><rect x="261.0" y="148" width="57" height="22" rx="6" fill="#0a0a0b" stroke="#26262a"/><text x="290" y="163" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="11" fill="#a8a29e">Docker</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="218" viewBox="0 0 448 218" role="img" aria-label="rastro: Complaint-to-root-cause AI agent">
+<rect x="14.5" y="14.5" width="419" height="189" rx="14" fill="#141413" stroke="#2a2a28"/>
+<text x="38" y="52" font-family="'Source Serif 4','Iowan Old Style','Palatino Linotype',Georgia,serif" font-size="21" font-weight="500" fill="#f5f4ef" text-anchor="start" >rastro</text>
+<text x="410" y="50" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#8b8a85" text-anchor="end" >↗</text>
+<text x="38" y="76" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5f4ef" text-anchor="start" >Complaint-to-root-cause AI agent</text>
+<text x="38" y="102" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#b9b8b2" text-anchor="start" >LangGraph agent that follows a CRM complaint through</text>
+<text x="38" y="121" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#b9b8b2" text-anchor="start" >SAP-format ERP records to the machine, with cited</text>
+<text x="38" y="140" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#b9b8b2" text-anchor="start" >evidence, human review and evals.</text>
+<rect x="38" y="166" width="86" height="24" rx="6" fill="#1a1a19" stroke="#2a2a28"/>
+<text x="80.85" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#b9b8b2" text-anchor="middle" >LangGraph</text>
+<rect x="129.7" y="166" width="71" height="24" rx="6" fill="#1a1a19" stroke="#2a2a28"/>
+<text x="165.25" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#b9b8b2" text-anchor="middle" >LiteLLM</text>
+<rect x="206.79999999999998" y="166" width="78" height="24" rx="6" fill="#1a1a19" stroke="#2a2a28"/>
+<text x="246.0" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#b9b8b2" text-anchor="middle" >pgvector</text>
+<rect x="291.2" y="166" width="64" height="24" rx="6" fill="#1a1a19" stroke="#2a2a28"/>
+<text x="323.09999999999997" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#b9b8b2" text-anchor="middle" >Docker</text>
 </svg>
