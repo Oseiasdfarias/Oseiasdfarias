@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="218" viewBox="0 0 448 218" role="img" aria-label="secure-agentic-supply-chain: AI agents with security and LGPD">
+<rect x="14.5" y="14.5" width="419" height="189" rx="14" fill="#ffffff" stroke="#e3e1d9"/>
+<text x="38" y="52" font-family="'Source Serif 4','Iowan Old Style','Palatino Linotype',Georgia,serif" font-size="21" font-weight="500" fill="#141413" text-anchor="start" >secure-agentic-supply-chain</text>
+<text x="410" y="50" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#87867f" text-anchor="end" >↗</text>
+<text x="38" y="76" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#141413" text-anchor="start" >AI agents with security and LGPD</text>
+<text x="38" y="102" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5e5d59" text-anchor="start" >AWS Agentic AI lab rebuilt with MCP, A2A, RAG,</text>
+<text x="38" y="121" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5e5d59" text-anchor="start" >memory and guardrails; personal data is</text>
+<text x="38" y="140" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5e5d59" text-anchor="start" >pseudonymized before the model.</text>
+<rect x="38" y="166" width="42" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="58.95" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >MCP</text>
+<rect x="85.9" y="166" width="42" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="106.85000000000001" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >A2A</text>
+<rect x="133.8" y="166" width="93" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="180.3" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >Guardrails</text>
+<rect x="232.8" y="166" width="86" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="275.65000000000003" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >AgentCore</text>
+</svg>
