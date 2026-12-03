@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="218" viewBox="0 0 448 218" role="img" aria-label="vibration-anomaly-detection: production anomaly detection, top 5% at Tractian">
+<rect x="14.5" y="14.5" width="419" height="189" rx="14" fill="#ffffff" stroke="#e3e1d9"/>
+<text x="38" y="52" font-family="'Source Serif 4','Iowan Old Style','Palatino Linotype',Georgia,serif" font-size="21" font-weight="500" fill="#141413" text-anchor="start" >vibration-anomaly-detection</text>
+<text x="410" y="50" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#87867f" text-anchor="end" >↗</text>
+<text x="38" y="76" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#141413" text-anchor="start" >Anomaly detection in production · top 5% Tractian</text>
+<text x="38" y="102" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5e5d59" text-anchor="start" >FastAPI in 3 replicas behind nginx, models</text>
+<text x="38" y="121" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5e5d59" text-anchor="start" >versioned in S3 and alert state in Redis.</text>
+<text x="38" y="140" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#5e5d59" text-anchor="start" >F1 of 0.864 on real data, p50 of 1.2 ms.</text>
+<rect x="38.0" y="166" width="71" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="73.5" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >FastAPI</text>
+<rect x="114.9" y="166" width="56" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="142.9" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >Redis</text>
+<rect x="176.8" y="166" width="35" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="194.3" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >S3</text>
+<rect x="217.7" y="166" width="56" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="245.7" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >nginx</text>
+<rect x="279.6" y="166" width="64" height="24" rx="6" fill="#f0eee6" stroke="#e3e1d9"/>
+<text x="311.6" y="182" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="500" fill="#5e5d59" text-anchor="middle" >Pytest</text>
+</svg>
